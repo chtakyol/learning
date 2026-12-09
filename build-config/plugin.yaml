@@ -1,0 +1,10 @@
+tasks:
+  generate:
+    action: !com.cihatakyol.learning.buildconfig.generateBuildConfig
+      propertiesFile: ${module.rootDir}/../local.properties
+      generatedSourceDir: ${taskOutputDir}
+
+generated:
+  sources:
+    - language: kotlin
+      directory: ${tasks.generate.action.generatedSourceDir}

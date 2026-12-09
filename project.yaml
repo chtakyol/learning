@@ -1,0 +1,8 @@
+modules:
+  - androidApp
+  - build-config
+  - iosApp
+  - shared
+
+plugins:
+  - ./build-config
